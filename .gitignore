@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.local
+playwright-report/
+test-results/
+worker/node_modules/
+worker/.wrangler/
+*.log
+.DS_Store
