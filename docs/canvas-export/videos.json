@@ -1,0 +1,204 @@
+{
+  "1": [
+    {
+      "module": 1,
+      "id": "PG9oKZdFb7w",
+      "title": "Network Stacks and the Internet - Computerphile",
+      "channel": "Computerphile",
+      "length": "7:11",
+      "why": "See how each network layer wraps the data passed down by the layer above."
+    },
+    {
+      "module": 1,
+      "id": "L6bDA5FK6gs",
+      "title": "IP Addresses and the Internet - Computerphile",
+      "channel": "Computerphile",
+      "length": "5:41",
+      "why": "A short introduction to IP addresses and how they identify destinations."
+    }
+  ],
+  "2": [
+    {
+      "module": 2,
+      "id": "uwoD5YsGACg",
+      "title": "TCP vs UDP Comparison",
+      "channel": "PowerCert Animated Videos",
+      "length": "4:37",
+      "why": "An animated comparison of TCP and UDP."
+    },
+    {
+      "module": 2,
+      "id": "ihvbhwGblQg",
+      "title": "Network Basics - Transport Layer and User Datagram Protocol Explained - Computerphile",
+      "channel": "Computerphile",
+      "length": "15:21",
+      "why": "Goes deeper into the transport layer and UDP."
+    }
+  ],
+  "3": [
+    {
+      "module": 3,
+      "id": "uOfonONtIuk",
+      "title": "How DNS Works - Computerphile",
+      "channel": "Computerphile",
+      "length": "8:04",
+      "why": "Explains how DNS turns a domain name into an IP address."
+    },
+    {
+      "module": 3,
+      "id": "g2fT-g9PX9o",
+      "title": "Network Ports Explained",
+      "channel": "PowerCert Animated Videos",
+      "length": "10:32",
+      "why": "Shows how ports deliver traffic to the right application."
+    }
+  ],
+  "4": [
+    {
+      "module": 4,
+      "id": "FTUV0t6JaDA",
+      "title": "NAT Explained - Network Address Translation",
+      "channel": "PowerCert Animated Videos",
+      "length": "4:26",
+      "why": "A quick animated look at address translation."
+    },
+    {
+      "module": 4,
+      "id": "kDEX1HXybrU",
+      "title": "What is a Firewall?",
+      "channel": "PowerCert Animated Videos",
+      "length": "6:25",
+      "why": "Explains how firewalls decide which traffic to allow."
+    }
+  ],
+  "5": [
+    {
+      "module": 5,
+      "id": "0TLDTodL7Lc",
+      "title": "Transport Layer Security (TLS) - Computerphile",
+      "channel": "Computerphile",
+      "length": "15:33",
+      "why": "Walks through the security properties behind HTTPS."
+    },
+    {
+      "module": 5,
+      "id": "NmM9HA2MQGI",
+      "title": "Secret Key Exchange (Diffie-Hellman) - Computerphile",
+      "channel": "Computerphile",
+      "length": "8:40",
+      "why": "Shows how two parties agree on a shared secret over an open network."
+    }
+  ],
+  "6": [
+    {
+      "module": 6,
+      "id": "nRZePB4kzWo",
+      "title": "WebRTC Signaling Servers",
+      "channel": "Kranky Geek",
+      "length": "40:38",
+      "why": "A conference talk on the role of signaling in a WebRTC call."
+    },
+    {
+      "module": 6,
+      "id": "5tBmkxpeTyE",
+      "title": "What Really Happens During a WebSockets Connection - Wiresharking WebSockets",
+      "channel": "Hussein Nasser",
+      "length": "13:53",
+      "why": "Looks at an actual WebSocket connection in captured traffic."
+    }
+  ],
+  "7": [
+    {
+      "module": 7,
+      "id": "JrxSDIJv5xs",
+      "title": "Swatting NATs with TURN and WebRTC",
+      "channel": "Kranky Geek",
+      "length": "24:08",
+      "why": "A conference talk on traversing NATs and using TURN relays."
+    }
+  ],
+  "8": [
+    {
+      "module": 8,
+      "id": "bd7_uM0yhVQ",
+      "title": "RTP vs RTCP vs SRTP: What's the Difference?",
+      "channel": "Tsahi Levent-Levi",
+      "length": "5:36",
+      "why": "A concise comparison of RTP, RTCP and SRTP."
+    }
+  ],
+  "9": [
+    {
+      "module": 9,
+      "id": "hw1pKiKyXlQ",
+      "title": "The jitter buffer: why your audio is late on purpose",
+      "channel": "Tsahi Levent-Levi",
+      "length": "3:26",
+      "why": "Explains why receivers deliberately delay audio to smooth out jitter."
+    }
+  ],
+  "10": [
+    {
+      "module": 10,
+      "id": "cmzERa0bk0Y",
+      "title": "Beyond P2P: Video Routing in WebRTC",
+      "channel": "Chrome for Developers",
+      "length": "19:31",
+      "why": "Explains why multiparty WebRTC calls use media servers."
+    },
+    {
+      "module": 10,
+      "id": "0Kwe94Apy-0",
+      "title": "Infrastructure Week 2023 -- Simulcast",
+      "channel": "Daily",
+      "length": "6:01",
+      "why": "Daily explains how simulcast helps video calls."
+    }
+  ],
+  "11": [
+    {
+      "module": 11,
+      "id": "n_b2sJP2pBk",
+      "title": "What is VoIP?",
+      "channel": "PowerCert Animated Videos",
+      "length": "7:34",
+      "why": "An animated introduction to voice over IP."
+    },
+    {
+      "module": 11,
+      "id": "T35t4czfWJo",
+      "title": "Integrate WebRTC, AI with POTS and old school mobile using Asterisk - Jöran Vinzens",
+      "channel": "CommCon",
+      "length": "19:57",
+      "why": "A conference talk connecting WebRTC and AI to traditional telephone calls."
+    }
+  ],
+  "12": [
+    {
+      "module": 12,
+      "id": "kpd9kApUYdM",
+      "title": "Making sense of WebRTC statistics",
+      "channel": "Kranky Geek",
+      "length": "14:33",
+      "why": "Shows how to read WebRTC statistics when debugging calls."
+    },
+    {
+      "module": 12,
+      "id": "3fRw4uKakLM",
+      "title": "Sean Dubois - Pion: Solving Production RTC problems with composable Go libraries",
+      "channel": "CommCon",
+      "length": "37:54",
+      "why": "A conference talk on solving production real-time communication problems."
+    }
+  ],
+  "13": [
+    {
+      "module": 13,
+      "id": "LVQnFzo3xn0",
+      "title": "Building an end-to-end WebRTC service",
+      "channel": "Kranky Geek",
+      "length": "30:23",
+      "why": "Covers the pieces involved in building a complete WebRTC service."
+    }
+  ]
+}
